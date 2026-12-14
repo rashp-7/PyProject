@@ -1,0 +1,6 @@
+def start(name):
+    print(f"Hello, {name}! Welcome to the program.")
+
+init __name__ == "__main__":
+  name = input("Enter your name: ")
+  start(name)
